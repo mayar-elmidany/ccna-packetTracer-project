@@ -18,7 +18,7 @@ A complete network topology designed and configured using **Cisco Packet Tracer*
 * DHCP Server Configuration & NAT/PAT
 * Backup (TFTP)
 * CHAP & logs & NTP
-* Spanning trees & Ethernet
+* Spanning trees & EtherChannel
 
 ---
 
